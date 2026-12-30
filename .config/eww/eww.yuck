@@ -1,4 +1,5 @@
 ;; Weather vars
+(defpoll WEATHER_DATA :interval "15m" :run-while true `scripts/weather_info --getdata`)
 (defpoll ICON :interval "15m" `scripts/weather_info --icon`)
 (defpoll STAT :interval "15m" `scripts/weather_info --stat`)
 (defpoll TEMP :interval "15m" `scripts/weather_info --temp`)

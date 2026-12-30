@@ -94,3 +94,7 @@ starship init fish | source
 wal -Renq
 
 neofetch
+
+if status is-login; and test (tty) = /dev/tty1
+    exec start-hyprland
+end
