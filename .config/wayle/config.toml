@@ -1,0 +1,90 @@
+[bar]
+scale = 0.800000011920929
+padding = 0.30000001192092896
+module-gap = 1.0
+bg = "transparent"
+background-opacity = 57
+border-color = "accent"
+
+[[bar.layout]]
+monitor = "*"
+show = true
+left = [
+    "dashboard",
+    "media",
+]
+center = ["hyprland-workspaces"]
+right = [
+    "systray",
+    "volume",
+    "storage",
+    "clock",
+]
+
+[modules.cava]
+framerate = 61
+high-cutoff = 16999
+color = "blue"
+button-bg-color = "transparent"
+border-color = "transparent"
+
+[modules.clock]
+format = "%Y-%m-%d %H:%M:%S"
+border-show = true
+
+[modules.hyprland-workspaces]
+min-workspace-count = 10
+app-icons-show = true
+app-icons-empty = ""
+label-size = 1.2000000476837158
+active-color = "border-accent"
+active-indicator = "underline"
+occupied-color = "status-info"
+empty-color = "status-success"
+container-bg-color = "status-info-subtle"
+
+[modules.separator]
+length = 2.0
+
+[modules.systray]
+item-gap = 1.25
+internal-padding = 1.0
+border-show = false
+icon-scale = 1.149999976158142
+button-bg-color = "transparent"
+
+[[modules.systray.overrides]]
+name = "*Solaar*"
+icon = "ld-mouse-symbolic"
+color = "green"
+
+[[modules.systray.overrides]]
+name = "*spotify*"
+icon = "si-spotify-symbolic"
+color = "yellow"
+
+[[modules.systray.overrides]]
+name = "*Steam*"
+icon = "si-steam-symbolic"
+color = "red"
+
+[[modules.systray.overrides]]
+name = "*chrome_status_icon_1*"
+icon = "si-discord-symbolic"
+color = "blue"
+
+[modules.weather]
+location = "Ystad"
+time-format = "24h"
+
+[styling]
+theme-provider = "pywal"
+pywal-apply-globally = true
+
+[wallpaper]
+cycling-enabled = true
+cycling-directory = "~/.local/share/wallpapers/"
+cycling-mode = "shuffle"
+cycling-interval-mins = 1440
+
+
